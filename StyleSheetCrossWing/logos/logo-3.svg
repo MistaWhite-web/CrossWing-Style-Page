@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <!-- Circular badge mark -->
+  <circle cx="30" cy="30" r="24" fill="#1A3C2E"/>
+  <text x="30" y="36" font-family="system-ui, sans-serif" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">CW</text>
+  <!-- Clean wordmark -->
+  <text x="64" y="35" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#1A3C2E" letter-spacing="0.5">CrossWing</text>
+  <text x="64" y="50" font-family="system-ui, sans-serif" font-size="9" font-weight="400" fill="#6B7280" letter-spacing="3">FIELD OPERATIONS</text>
+</svg>

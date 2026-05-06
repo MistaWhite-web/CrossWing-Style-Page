@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none">
+  <!-- Geometric wing mark -->
+  <polygon points="8,48 28,12 38,30 28,30" fill="#3B82F6"/>
+  <polygon points="38,30 48,12 58,48 38,48" fill="#1E3A5F"/>
+  <!-- Wordmark -->
+  <text x="70" y="42" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#1E3A5F" letter-spacing="-0.5">CrossWing</text>
+</svg>
